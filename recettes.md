@@ -3,3 +3,4 @@ Pâtes
 Tiramisu
 Gaufres
 Entrée : Crevettes Avocat
+Plat : Poulet teriyaki
