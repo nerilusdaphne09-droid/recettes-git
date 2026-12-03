@@ -1,3 +1,4 @@
 Salade
 Pâtes
 Tiramisu
+Gaufres
